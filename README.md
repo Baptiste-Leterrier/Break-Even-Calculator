@@ -12,7 +12,7 @@ Use the calculator now to find your break-even point for task automation.
 
 This tool helps you determine whether it's worth automating a repetitive task by calculating the break-even point. By entering:
 - How long the task takes to complete manually
-- How often you perform the task per week
+- How often you perform the task
 - How long it would take to automate the task
 
 The calculator tells you the maximum time you should spend automating to make it worthwhile over a 3-month period.
